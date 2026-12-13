@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+outputs/
+.prompts/
+*.mp4
+*.mov
+*.mkv
+.DS_Store
+Thumbs.db
