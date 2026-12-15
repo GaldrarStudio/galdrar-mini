@@ -3,7 +3,7 @@
 A lightweight, single-file, zero-dependency local web studio for [**`sfumato-ai/tela`**](https://github.com/sfumato-ai/tela) — built for fast, linear bare-metal filmmaking on **Linux and Windows**.
 
 <p align="center">
-  <img src="docs/github-og-galdrar-mini.png" alt="Galdrar Mini — Direction, freedom, not luck. Free, open-source bare-metal local studio." width="100%" />
+  <img src="docs/github-og-galdrar-mini.png" alt="Galdrar Mini — Freedom to direct. Free, open-source bare-metal local studio." width="100%" />
 </p>
 <p align="center">
   <em>Zero-LoRA Character Sheet → Scene Keyframe → Native 1080p Video + Audio → Live 60fps Cinema Matte Grade, 100% local on one RTX 4090.</em>
@@ -74,7 +74,7 @@ python3 galdrar_mini.py \
 
 **Galdrar Mini** is the fast, single-file taste. When pure 2D prompting hits its wall—shifting floors, drifting camera paths, inconsistent characters across scenes, or juggling five separate tools—**Galdrar Studio** brings the whole film set into one private, offline desktop studio for **Linux & Windows**:
 
-- **3D Stage → Cinema (*Direction, freedom, not luck*):** Pose articulated mannequins, block real 3D sets, props, and camera moves (with Start/End poses and repeating cycles), and lock video & stills directly to 3D depth and shape—no more swimming backgrounds.
+- **3D Stage → Cinema (*Freedom to direct*):** Pose articulated mannequins, block real 3D sets, props, and camera moves (with Start/End poses and repeating cycles), and lock video & stills directly to 3D depth and shape—no more swimming backgrounds.
 - **Persistent Cast Across Shots:** Build reusable characters (face, body, clothes, voice) that carry consistently across scenes, plus one-click **2D → 3D prop creation (TRELLIS2)** straight onto your 3D Stage.
 - **Multi-Model Freedom (12 GB VRAM Floor):** Runs open, commercial-friendly and SOTA models under one roof—**Krea 2, Klein, Qwen Image Edit, SDXL, LTX, MiniMax-H3, SeedVR2 HD Upscale**, and local **Ollama** prompt writing—with automatic VRAM coordination and honest hardware tiers.
 - **2D Canvas + Storyboard + Cinema Finish:** Layered inpainting/outpainting/cutouts, multi-shot Storyboard export with ducking music beds & unified loudness, **Pro-Mist / Halation** optical bloom, live 60fps **Cinema Matte** grading, and 10-bit Master H.264 export.
